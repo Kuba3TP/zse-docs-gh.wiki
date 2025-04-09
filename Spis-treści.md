@@ -1,4 +1,4 @@
-[Spis Treści](https://github.com/maciekmaly666/zse-docs-gh/wiki/Spis-tre%C5%9Bci) <br>
+[Spis Treści](https://github.com/Kuba3TP/zse-docs-gh/wiki/Spis-tre%C5%9Bci) <br>
 --------
 - [JavaDoc](https://github.com/maciekmaly666/zse-docs-gh/wiki/JavaDoc) dla jezyka Java tworzy witryne dokumentacji
 - [PyDoc](https://github.com/maciekmaly666/zse-docs-gh/wiki/PyDoc) dla jezyka Python tworzy dokument HTML lub Pyhon'owski plik pomocy terminalowej
